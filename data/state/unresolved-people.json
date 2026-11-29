@@ -24,7 +24,9 @@
   "koodin 9": 1,
   "vaquar khan": 2
  },
- "git": {},
+ "git": {
+  "dependabot": 11
+ },
  "syncdocs:catalog": {
   "Alex": 9,
   "All-in-one PR": 3,
