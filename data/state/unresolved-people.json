@@ -1,7 +1,7 @@
 {
  "devlist": {
   "Aastha Agrrawal": 2,
-  "Alex Cruise": 12,
+  "Alex Cruise": 14,
   "Alex Prosak": 2,
   "Amit Sharma": 1,
   "Anand Kumar Sankaran": 2,
@@ -12,6 +12,7 @@
   "Elizabeth Garrett Christensen": 1,
   "Hossein Torabi": 1,
   "Huang-Hsiang Cheng": 1,
+  "Justin Mclean": 1,
   "Khalef Ahmed Khalil": 1,
   "Manish Malhotra": 1,
   "Mukund Madhav Thakur": 1,
@@ -28,8 +29,10 @@
  },
  "git": {
   "Badal Prasad Singh": 1,
-  "Pralay Ghosh": 1,
-  "TEJA P C": 1
+  "Dhruv Gupta": 1,
+  "Michalis Papadimitriou": 1,
+  "Vibhu Mishra": 1,
+  "dependabot": 6
  },
  "syncdocs:catalog": {
   "Alex": 9,
