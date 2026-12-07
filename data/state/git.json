@@ -7,8 +7,8 @@
     "apache/iceberg": "bdeb3627537e2f4418553c7af4b7ee64774a0318",
     "apache/iceberg-python": "9abf5b1919f5767b8bd70a8fc9135183a7026257"
   },
-  "last_run": "2026-12-06T21:47:17Z",
-  "last_success": "2026-12-06T21:47:17Z",
+  "last_run": "2026-12-07T11:24:03Z",
+  "last_success": "2026-12-07T11:24:03Z",
   "source": "git",
   "status": "ok"
 }
