@@ -1,37 +1,37 @@
 {
   "counts": {
-    "api_calls": 8,
+    "api_calls": 10,
     "backfill": "complete",
-    "last_comments": 33,
-    "last_issues": 7,
-    "last_prs": 57
+    "last_comments": 132,
+    "last_issues": 24,
+    "last_prs": 123
   },
   "cursor": {
     "apache/iceberg": {
       "issue_comments_caught_up": true,
-      "issue_comments_updated": "2026-12-13T06:07:52Z",
+      "issue_comments_updated": "2026-12-14T04:08:17Z",
       "issues_caught_up": true,
-      "issues_updated": "2026-12-13T06:07:52Z",
+      "issues_updated": "2026-12-14T00:19:32Z",
       "open_fields_version": 2,
       "prs_caught_up": true,
-      "prs_updated": "2026-12-13T08:27:43Z",
+      "prs_updated": "2026-12-14T04:22:00Z",
       "review_comments_caught_up": true,
-      "review_comments_updated": "2026-12-13T08:27:43Z"
+      "review_comments_updated": "2026-12-14T04:19:44Z"
     },
     "apache/iceberg-python": {
       "issue_comments_caught_up": true,
-      "issue_comments_updated": "2026-12-13T02:04:03Z",
+      "issue_comments_updated": "2026-12-14T04:22:45Z",
       "issues_caught_up": true,
-      "issues_updated": "2026-12-13T04:52:09Z",
+      "issues_updated": "2026-12-14T04:22:45Z",
       "open_fields_version": 2,
       "prs_caught_up": true,
-      "prs_updated": "2026-12-13T05:33:12Z",
+      "prs_updated": "2026-12-14T04:57:06Z",
       "review_comments_caught_up": true,
-      "review_comments_updated": "2026-12-13T05:33:12Z"
+      "review_comments_updated": "2026-12-14T04:57:06Z"
     }
   },
-  "last_run": "2026-12-13T08:30:14Z",
-  "last_success": "2026-12-13T08:30:14Z",
+  "last_run": "2026-12-14T04:59:24Z",
+  "last_success": "2026-12-14T04:59:24Z",
   "source": "github",
   "status": "ok"
 }
