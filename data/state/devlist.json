@@ -1,11 +1,11 @@
 {
   "counts": {
     "last_changed": 0,
-    "last_new": 8
+    "last_new": 22
   },
   "cursor": "2026-12",
-  "last_run": "2026-12-15T04:58:04Z",
-  "last_success": "2026-12-15T04:58:04Z",
+  "last_run": "2026-12-16T03:40:07Z",
+  "last_success": "2026-12-16T03:40:07Z",
   "source": "devlist",
   "status": "ok"
 }
