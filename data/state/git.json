@@ -1,14 +1,14 @@
 {
   "counts": {
-    "last_new": 5,
+    "last_new": 9,
     "spec_sections": 520
   },
   "cursor": {
-    "apache/iceberg": "a95d16dfc373bbced8160e62e1d406bc9dc51cee",
-    "apache/iceberg-python": "bc49d990ebd724bf7e73650b219e28728c2481e3"
+    "apache/iceberg": "fd2f3b6b02b5d02ebf64dc756c8e16116ecf6497",
+    "apache/iceberg-python": "d0959bad7a7bd7114c9e1519509a35b07559414d"
   },
-  "last_run": "2026-12-20T07:56:23Z",
-  "last_success": "2026-12-20T07:56:23Z",
+  "last_run": "2026-12-20T14:22:39Z",
+  "last_success": "2026-12-20T14:22:39Z",
   "source": "git",
   "status": "ok"
 }
