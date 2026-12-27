@@ -29,7 +29,9 @@
   "rakesh.pai.ieee.org": 3,
   "vaquar khan": 2
  },
- "git": {},
+ "git": {
+  "dependabot": 8
+ },
  "syncdocs:catalog": {
   "Alex": 9,
   "All-in-one PR": 3,
